@@ -19,7 +19,7 @@ with open('stardew-crops.csv', 'r') as file:
         row = new_st.split(',')
         row = row[1:]
         row[3] = int(row[3])
-        if row[4] == '':
+        """if row[4] == '':
             row[4] = -1
         else:
             row[4] = int(row[4])
@@ -27,7 +27,10 @@ with open('stardew-crops.csv', 'r') as file:
         if row[6] == '':
             row[6] = -1
         else:
-            row[6] = int(row[6])
+            row[6] = int(row[6])"""
+        for r in range(len(row)):
+            if row[r] == '':
+                row[r] = -1
         #print(new_st)
         print(row)
         output.append(row)
