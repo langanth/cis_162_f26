@@ -1,0 +1,45 @@
+id,name,type,seasons,growth_days,regrow_days,sell_price,seed_cost
+amaranth,Amaranth,vegetable,fall,7,,150,210
+ancient-fruit,Ancient Fruit,fruit,spring/summer/fall,28,7,550,
+artichoke,Artichoke,vegetable,fall,8,,160,90
+beet,Beet,vegetable,fall,6,,100,80
+blue-jazz,Blue Jazz,flower,spring,7,,50,90
+blueberry,Blueberry,fruit,summer,13,4,50,80
+bok-choy,Bok Choy,vegetable,fall,4,,80,300
+broccoli,Broccoli,vegetable,fall,8,4,70,
+cactus-fruit,Cactus Fruit,fruit,spring/summer/fall/winter,12,3,75,
+carrot,Carrot,vegetable,spring,3,,35,
+cauliflower,Cauliflower,vegetable,spring,12,,175,160
+coffee-bean,Coffee Bean,other,spring/summer,10,2,15,
+corn,Corn,vegetable,summer/fall,14,4,50,150
+cranberries,Cranberries,fruit,fall,7,5,75,240
+eggplant,Eggplant,vegetable,fall,5,5,60,20
+fairy-rose,Fairy Rose,flower,fall,12,,290,400
+garlic,Garlic,vegetable,spring,4,,60,240
+grape,Grape,fruit,fall,10,3,80,60
+green-bean,Green Bean,vegetable,spring,10,3,40,60
+hops,Hops,vegetable,summer,11,1,25,60
+hot-pepper,Hot Pepper,fruit,summer,5,3,40,40
+kale,Kale,vegetable,spring,6,,110,280
+melon,Melon,fruit,summer,12,,250,160
+parsnip,Parsnip,vegetable,spring,4,,35,120
+pineapple,Pineapple,fruit,summer,14,7,300,
+poppy,Poppy,flower,summer,7,,140,300
+potato,Potato,vegetable,spring,6,,80,200
+powdermelon,Powdermelon,fruit,winter,7,,60,
+pumpkin,Pumpkin,vegetable,fall,13,,320,200
+radish,Radish,vegetable,summer,6,,90,160
+red-cabbage,Red Cabbage,vegetable,summer,9,,260,300
+rhubarb,Rhubarb,fruit,spring,13,,220,200
+starfruit,Starfruit,fruit,summer,13,,750,800
+strawberry,Strawberry,fruit,spring,8,4,120,100
+summer-spangle,Summer Spangle,flower,summer,8,,90,150
+summer-squash,Summer Squash,vegetable,summer,6,3,45,
+sunflower,Sunflower,flower,summer/fall,8,,80,125
+sweet-gem-berry,Sweet Gem Berry,other,fall,24,,3000,1000
+taro-root,Taro Root,vegetable,summer,10,,100,
+tomato,Tomato,vegetable,summer,11,4,60,50
+tulip,Tulip,flower,spring,6,,30,80
+unmilled-rice,Unmilled Rice,vegetable,spring,8,,30,120
+wheat,Wheat,vegetable,summer/fall,4,,25,130
+yam,Yam,vegetable,fall,10,,160,120
