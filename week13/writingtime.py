@@ -7,6 +7,12 @@ file = open("write.txt", "w")
 file.write("Goodbye!")
 file.close()
 
+"""
+a -> append mode
+if file doesn't exist, it gets created
+if a file does exist, it will add directly to the
+end of the file
+"""
 file = open("app.txt", "a")
 file.write(str(3))
 file.write("\n")
