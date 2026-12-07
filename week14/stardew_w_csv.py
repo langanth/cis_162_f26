@@ -12,12 +12,9 @@ class Crop:
         self.cost = cost
 
 if __name__ == "__main__":
-
     output = []
-
     #with open('stardew-crops.csv', 'r') as file:
     with open("stardew-crops.csv", "r", newline="\n") as file:
-
         #data = file.readlines()
         data = csv.reader(file, delimiter=',')
         header = True
