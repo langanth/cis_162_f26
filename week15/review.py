@@ -3,3 +3,4 @@ with open("ex.txt", "a") as file:
     #file.write('ghi')
     file.write('jkl')
     file.write('\n')
+
